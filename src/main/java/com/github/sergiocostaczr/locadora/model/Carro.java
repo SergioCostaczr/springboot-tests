@@ -11,7 +11,11 @@ public class Carro {
     }
 
     public Double calcularValorAluguel(int dias){
-        return dias * valorDiaria;
+        int desconto = 0;
+        if (dias > 5){
+            desconto = 50;
+        }
+        return (dias * valorDiaria) - 50;
     }
 
     public String getModelo() {
