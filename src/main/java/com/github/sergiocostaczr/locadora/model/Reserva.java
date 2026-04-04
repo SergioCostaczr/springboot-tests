@@ -1,6 +1,6 @@
 package com.github.sergiocostaczr.locadora.model;
 
-import com.github.sergiocostaczr.locadora.exception.ReservaInvalidaException;
+import com.github.sergiocostaczr.locadora.model.exception.ReservaInvalidaException;
 
 public class Reserva {
     private Cliente cliente;

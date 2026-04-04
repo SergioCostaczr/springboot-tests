@@ -1,12 +1,9 @@
 package com.github.sergiocostaczr.locadora.model;
 
-import com.github.sergiocostaczr.locadora.exception.ReservaInvalidaException;
+import com.github.sergiocostaczr.locadora.model.exception.ReservaInvalidaException;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.function.Executable;
-
-
 
 
 public class ReservaTest{
