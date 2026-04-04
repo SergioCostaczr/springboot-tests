@@ -15,7 +15,7 @@ public class Carro {
         if (dias > 5){
             desconto = 50;
         }
-        return (dias * valorDiaria) - 50;
+        return (dias * valorDiaria) - desconto;
     }
 
     public String getModelo() {
