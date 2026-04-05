@@ -21,7 +21,7 @@ public class CarroService {
         if (carro.getValorDiaria() <= 0 ){
             throw new IllegalArgumentException("Preco da diaria nao pode ser negativo");
         }
-        return carroRepository .save(carro);
+        return carroRepository.save(carro);
     }
 
     public CarroEntity atualizar(Long id, CarroEntity carroAtualizado){
@@ -40,7 +40,7 @@ public class CarroService {
                 .findById(id)
                 .orElseThrow(() -> new EntityNotFoundException("Carro não encontrada"));
 
-        carroRepository.deleteById(id);
+        carroRepository.deleteById(carroExistente.getId());
     }
     public CarroEntity buscarPorId(Long id){
         return  carroRepository
@@ -49,7 +49,7 @@ public class CarroService {
 
     }
 
-    public List<CarroEntity> list (){
+    public List<CarroEntity> listarTodos (){
         return carroRepository.findAll();
     }
 }
