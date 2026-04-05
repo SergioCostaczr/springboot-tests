@@ -17,8 +17,7 @@ public class CarroEntity {
     public CarroEntity() {
     }
 
-    public CarroEntity(Long id, String modelo, double valorDiaria) {
-        this.id = id;
+    public CarroEntity(String modelo, double valorDiaria) {
         this.modelo = modelo;
         this.valorDiaria = valorDiaria;
     }
